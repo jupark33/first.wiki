@@ -1,0 +1,7 @@
+* sts3 설치 : https://github.com/spring-attic/toolsuite-distribution/wiki/Spring-Tool-Suite-3 
+* https://download.springsource.com/release/STS/3.9.18.RELEASE/dist/e4.21/spring-tool-suite-3.9.18.RELEASE-e4.21.0-win32-x86_64.zip
+* sts.ini 파일 수정 : https://life-with-coding.tistory.com/446
+* tomcat9 zip 파일 다운로드 : https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.89/bin/apache-tomcat-9.0.89.zip
+ 
+* eclipse+tomcat : https://yoo11052.tistory.com/120
+* https://iclass.tistory.com/entry/Simple-Spring-Web-Maven-Example
