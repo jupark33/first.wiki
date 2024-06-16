@@ -6,5 +6,5 @@
 * eclipse+tomcat : https://yoo11052.tistory.com/120
 * https://iclass.tistory.com/entry/Simple-Spring-Web-Maven-Example
    
-* https://github.com/jupark33/first/wiki/CH1-Spring-WEB-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95
+* [Spring Web 프로젝트 생성 따라하기](https://github.com/jupark33/first/wiki/CH1-Spring-WEB-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 
