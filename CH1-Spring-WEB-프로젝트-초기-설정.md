@@ -42,13 +42,13 @@
 13.1 실제 웹브라우저에 표시된 jsp 파일 경로    
 ![실제 웹브라우저에 표시된 jsp](https://github.com/jupark33/first/blob/master/screenshot/13_%EC%A3%BC%EC%86%8C%EC%9E%85%EB%A0%A5.jpg)  
 
-14.Window > Perspective > Open Perspective > Other...
+14.Window > Perspective > Open Perspective > Other...  
 ![](https://raw.githubusercontent.com/jupark33/first/master/screenshot/14_perspective_git%EC%9C%BC%EB%A1%9C%EB%B3%80%EA%B2%BD.jpg)  
   
 15.로컬 git repository 생성  
 ![Create new local git repository](https://raw.githubusercontent.com/jupark33/first/master/screenshot/15_create_new_local_git_repository.jpg)  
 
-16.로컬 git repository 생성됨 
+16.로컬 git repository 생성됨  
 ![로컬 git repository](https://raw.githubusercontent.com/jupark33/first/master/screenshot/16_local_git_repo_%EC%83%9D%EC%84%B1%EB%90%A8.jpg)  
 
 17.Spring Perspective 클릭 ( 상단 우측에서 2번째 아이콘 )  
@@ -71,10 +71,10 @@
    
 23.git perspective 클릭  
 ![git perspective 클릭](https://github.com/jupark33/first/assets/5705077/ee4c2e1c-6224-4d88-8f28-9d5dba5bb81d)  
-  
+   
 Team > Show in History  
 ![Show in History](https://github.com/jupark33/first/assets/5705077/94784337-5961-4731-9ae2-5bc59fc43c89)
-
+  
 24. 커밋 히스토리 확인   
 ![커밋 히스토리](https://github.com/jupark33/first/assets/5705077/050958fd-c915-4039-a9ac-4212bf5cf0cc)  
  
