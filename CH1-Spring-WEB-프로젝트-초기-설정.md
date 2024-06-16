@@ -1,10 +1,10 @@
 1.신규 프로젝트  
 ![신규프로젝트](https://raw.githubusercontent.com/jupark33/first/master/screenshot/1_new_project_springlegacy.jpg)  
 
-2.3333  
+2.Next 클릭  
 ![maven](https://raw.githubusercontent.com/jupark33/first/master/screenshot/2_new_project_maven.jpg)  
   
-3.3333  
+3.프로젝트명 first 입력, Simple Spring Web Maven 선택후 Finish 클릭  
 ![Simple Spring maven web](https://raw.githubusercontent.com/jupark33/first/master/screenshot/3_spring_web_first.jpg)  
   
 4.4  
@@ -51,11 +51,30 @@
 16.로컬 git repository 생성됨 
 ![로컬 git repository](https://raw.githubusercontent.com/jupark33/first/master/screenshot/16_local_git_repo_%EC%83%9D%EC%84%B1%EB%90%A8.jpg)  
 
-17.17
-![]()  
-18.18
-![]()  
-19.19
-![]()  
-20.20
-21.21
+17.Spring Perspective 클릭 ( 상단 우측에서 2번째 아이콘 )  
+![Spring Perspective](https://raw.githubusercontent.com/jupark33/first/master/screenshot/17_%EC%B2%AB%EB%B2%88%EC%A7%B8_perspective%ED%81%B4%EB%A6%AD.jpg)  
+  
+18.Team > Share Project  
+![Share Project](https://raw.githubusercontent.com/jupark33/first/master/screenshot/18_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9A%B0%ED%81%B4%EB%A6%AD_team_shareproject.jpg)  
+  
+19.Repository선택  
+![Repository선택](https://raw.githubusercontent.com/jupark33/first/master/screenshot/19_%EB%B0%A9%EA%B8%88%EC%83%9D%EC%84%B1%ED%95%9C_local_repo%EC%84%A0%ED%83%9D.jpg)  
+  
+20.Finish클릭  
+![Finsih클릭](https://raw.githubusercontent.com/jupark33/first/master/screenshot/20_finish%ED%81%B4%EB%A6%AD.jpg)  
+  
+21.Git Staging 탭에서 ++ 클릭  
+![GitStaging탭에서 ++클릭](https://raw.githubusercontent.com/jupark33/first/master/screenshot/21_%2B%2B%EB%B2%84%ED%8A%BC%ED%81%B4%EB%A6%AD%ED%95%98%EC%97%AC_%EB%AA%A8%EB%93%A0%ED%8C%8C%EC%9D%BC%EC%9D%84staging%EC%9C%BC%EB%A1%9C.jpg)  
+  
+22.커밋  
+![커밋](https://raw.githubusercontent.com/jupark33/first/master/screenshot/22_commit.jpg)  
+   
+23.git perspective 클릭  
+![git perspective 클릭](https://github.com/jupark33/first/assets/5705077/ee4c2e1c-6224-4d88-8f28-9d5dba5bb81d)  
+  
+Team > Show in History  
+![Show in History](https://github.com/jupark33/first/assets/5705077/94784337-5961-4731-9ae2-5bc59fc43c89)
+
+24. 커밋 히스토리 확인   
+![커밋 히스토리](https://github.com/jupark33/first/assets/5705077/050958fd-c915-4039-a9ac-4212bf5cf0cc)  
+ 
