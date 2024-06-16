@@ -20,13 +20,13 @@
 7.7 웹브라우저 실행 http://localhost:8080/first 화면에서 세번재 링크 클릭  
 ![image](https://github.com/jupark33/first/assets/5705077/cd21e963-d975-47c7-a73f-56e236f6221c)
   
-8.8
+8.8 main 페이지 접속됨  
 ![image](https://github.com/jupark33/first/assets/5705077/cfc57989-666d-4bc5-b613-f9fda27b0f9a)
   
-9.9
+9.9 showMessage.jsp 코드 수정  
 ![image](https://github.com/jupark33/first/assets/5705077/c7259d06-e4e8-4f6c-985e-38d1295c11ce)
   
-10.10  
+10.10 github push  
 ![image](https://github.com/jupark33/first/assets/5705077/37f45eeb-579b-404a-804d-bd6ed7831d89) 
   
   
