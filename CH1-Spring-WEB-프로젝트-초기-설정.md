@@ -7,24 +7,24 @@
 3.프로젝트명 first 입력, Simple Spring Web Maven 선택후 Finish 클릭  
 ![Simple Spring maven web](https://raw.githubusercontent.com/jupark33/first/master/screenshot/3_spring_web_first.jpg)  
   
-4.4  
+4.프로젝트 생성됨 모습  
 ![프로젝트 생성된 모습](https://github.com/jupark33/first/blob/master/screenshot/4_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%83%9D%EC%84%B1%EB%90%9C%EB%AA%A8%EC%8A%B5.jpg)  
 ![maven update](https://raw.githubusercontent.com/jupark33/first/master/screenshot/4_1_%EC%A3%BC%EC%9D%98_2%EB%B2%88%EC%9D%B4%EC%83%81%ED%95%B4%EC%95%BC%ED%95%A0%EC%88%98%EB%8F%84_maven_updateproject.jpg)  
 참고 : Project exploreor  
 ![참고 프로젝트 explorer](https://raw.githubusercontent.com/jupark33/first/master/screenshot/4_2_project_explorer%EC%84%A0%ED%83%9D.jpg)  
   
-5.55  
+5.프로젝트선택 > 우클릭 > Run On Server 클릭  
 ![RunOnServer](https://raw.githubusercontent.com/jupark33/first/master/screenshot/5_run_on_server.jpg)  
 
-6.6  
+6.Add new server클릭    
 ![Add new server](https://raw.githubusercontent.com/jupark33/first/master/screenshot/6_Server%ED%83%AD_%EC%9A%B0%ED%81%B4%EB%A6%AD_New_Server.jpg)  
 
 7.톰캣9 선택  
 ![Tomcat9 선택](https://raw.githubusercontent.com/jupark33/first/master/screenshot/7_tomcat9%EC%84%A0%ED%83%9D_finish.jpg)  
   
-8.8  
+8.Add and Remove 클릭    
 ![Add and Remove](https://raw.githubusercontent.com/jupark33/first/master/screenshot/8_tomcat_addandremove.jpg)  
-
+  
 9.프로젝트_선택후 add 클릭  
 ![프로젝트_선택후 add 클릭](https://raw.githubusercontent.com/jupark33/first/master/screenshot/9_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%84%A0%ED%83%9D%ED%9B%84_add%ED%81%B4%EB%A6%AD.jpg)  
 
